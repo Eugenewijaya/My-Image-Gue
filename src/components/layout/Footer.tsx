@@ -19,7 +19,7 @@ export const Footer = () => {
           <p className="flex items-center gap-1">
             Built with <Heart size={14} className="text-rose-500 fill-rose-500" /> for absolute privacy.
           </p>
-          <p>&copy; {new Date().getFullYear()} My Image Gue. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Eugenewijaya. All rights reserved.</p>
         </div>
 
         <div className="flex gap-4">

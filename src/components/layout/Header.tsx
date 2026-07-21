@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Sparkles } from "lucide-react";
+import Image from "next/image";
 
 export const Header = () => {
   return (
@@ -14,8 +14,8 @@ export const Header = () => {
           className="flex items-center gap-2 cursor-pointer"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-600 to-cyan-500 flex items-center justify-center text-white">
-            <Sparkles size={18} />
+          <div className="w-9 h-9 rounded-full overflow-hidden border-2 border-white shadow-md relative">
+            <Image src="/logo.png" alt="My Image Gue Logo" fill className="object-cover" />
           </div>
           <span className="font-bold text-xl text-slate-800 tracking-tight">My Image Gue</span>
         </motion.div>
