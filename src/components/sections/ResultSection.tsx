@@ -101,13 +101,13 @@ export const ResultSection = () => {
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          className="mt-12 flex gap-6"
+          className="mt-12 flex flex-col sm:flex-row gap-4 sm:gap-6 w-full sm:w-auto px-4 sm:px-0"
         >
           <motion.button
             whileHover={{ scale: 1.05, boxShadow: '0 0 20px rgba(0, 240, 255, 0.4)' }}
             whileTap={{ scale: 0.95 }}
             onClick={handleDownload}
-            className="px-8 py-4 bg-[var(--color-primary-cyan)] text-[var(--color-background)] font-bold rounded-full text-lg flex items-center gap-3"
+            className="px-8 py-4 bg-[var(--color-primary-cyan)] text-[var(--color-background)] font-bold rounded-full text-lg flex items-center justify-center gap-3 w-full sm:w-auto"
           >
             <Download size={24} />
             Download {resultType === 'svg' ? 'SVG' : 'Foto'}
@@ -117,7 +117,7 @@ export const ResultSection = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             onClick={reset}
-            className="px-8 py-4 bg-white/10 text-white font-bold rounded-full text-lg flex items-center gap-3 border border-white/20 hover:bg-white/20 transition-colors"
+            className="px-8 py-4 bg-white/10 text-white font-bold rounded-full text-lg flex items-center justify-center gap-3 border border-white/20 hover:bg-white/20 transition-colors w-full sm:w-auto"
           >
             <RotateCcw size={24} />
             Mulai Lagi

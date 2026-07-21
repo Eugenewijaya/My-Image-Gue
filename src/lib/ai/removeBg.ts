@@ -48,7 +48,14 @@ export const processRemoveBg = async (imageUrl: string, onProgress?: (progress: 
       }
     };
     
+    const errorHandler = (e: ErrorEvent) => {
+      aiWorker.removeEventListener('message', messageHandler);
+      aiWorker.removeEventListener('error', errorHandler);
+      reject(new Error("Worker crash atau gagal memproses gambar. Coba lagi."));
+    };
+    
     aiWorker.addEventListener('message', messageHandler);
+    aiWorker.addEventListener('error', errorHandler);
     aiWorker.postMessage({ type: 'process', modelType: 'removeBg', imageUrl });
   });
 };

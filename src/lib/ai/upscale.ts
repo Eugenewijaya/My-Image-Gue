@@ -26,7 +26,14 @@ export const initUpscaleModel = async (onProgress?: (progress: any) => void) => 
       }
     };
     
+    const errorHandler = (e: ErrorEvent) => {
+      aiWorker.removeEventListener('message', messageHandler);
+      aiWorker.removeEventListener('error', errorHandler);
+      reject(new Error("Worker gagal dimuat. Pastikan koneksi internet stabil."));
+    };
+    
     aiWorker.addEventListener('message', messageHandler);
+    aiWorker.addEventListener('error', errorHandler);
     aiWorker.postMessage({ type: 'init', modelType: 'upscale' });
   });
 };
@@ -48,7 +55,14 @@ export const processUpscale = async (imageUrl: string, onProgress?: (progress: a
       }
     };
     
+    const errorHandler = (e: ErrorEvent) => {
+      aiWorker.removeEventListener('message', messageHandler);
+      aiWorker.removeEventListener('error', errorHandler);
+      reject(new Error("Worker crash atau gagal memproses gambar. Coba lagi."));
+    };
+    
     aiWorker.addEventListener('message', messageHandler);
+    aiWorker.addEventListener('error', errorHandler);
     aiWorker.postMessage({ type: 'process', modelType: 'upscale', imageUrl });
   });
 };

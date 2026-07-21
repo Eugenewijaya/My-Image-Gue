@@ -170,7 +170,9 @@ export const ToolsSection = () => {
                       setResult(result, type);
                     }
                   } catch (e: any) {
-                    setProcessStatus('error', e.message || 'An error occurred during processing');
+                    // Cek jika error terkait Web Worker / timeout
+                    const errorMessage = e.message || 'Waduh, ada masalah saat memproses gambar nih.';
+                    setProcessStatus('error', errorMessage);
                   }
                 }}
                 className="px-8 py-4 bg-[var(--color-primary-blue)] text-white font-bold rounded-full shadow-lg shadow-blue-500/40 text-lg w-full"

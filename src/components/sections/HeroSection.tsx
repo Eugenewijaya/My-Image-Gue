@@ -15,16 +15,7 @@ export const HeroSection = () => {
         style={{ y, opacity }}
         className="relative z-10 text-center px-4 max-w-3xl mx-auto"
       >
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1, type: "spring", bounce: 0.5 }}
-          className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full border border-blue-500/20 bg-blue-50/50 backdrop-blur-sm text-blue-700 font-medium text-sm shadow-sm"
-        >
-          <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-          Aman 100%, semua diproses langsung di devicemu. Nggak ada data yang nyangkut di server.
-        </motion.div>
-        
+
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
