@@ -2,6 +2,7 @@ import { env, AutoModel, AutoProcessor, RawImage } from '@xenova/transformers';
 
 env.allowLocalModels = false;
 env.useBrowserCache = true;
+env.backends.onnx.wasm.wasmPaths = 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.14.0/dist/';
 
 const models: Record<string, { model: any; processor: any }> = {
   upscale: { model: null, processor: null },
@@ -19,7 +20,9 @@ const initModel = async (type: string, onProgress: (progress: any) => void) => {
   
   const modelId = getModelConfig(type);
   
-  models[type].processor = await AutoProcessor.from_pretrained(modelId);
+  models[type].processor = await AutoProcessor.from_pretrained(modelId, {
+    progress_callback: onProgress,
+  });
   models[type].model = await AutoModel.from_pretrained(modelId, {
     progress_callback: onProgress,
   });

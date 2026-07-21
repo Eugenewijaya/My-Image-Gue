@@ -28,6 +28,15 @@ export default function Home() {
 
       {/* Scrollytelling Sections */}
       <HeroSection />
+      
+      {/* Placeholder Fitur Section */}
+      <section id="fitur-section" className="relative py-20 px-4 z-10 flex items-center justify-center min-h-[40vh] border-y border-white/20 bg-white/5 backdrop-blur-sm">
+        <div className="text-center">
+          <h2 className="text-3xl font-bold text-slate-700 mb-4">Fitur Kece Lainnya (Segera Hadir)</h2>
+          <p className="text-slate-500 max-w-md mx-auto">Bagian ini sengaja dikosongin dulu buat tempat fitur-fitur baru ke depannya. Santai, yang penting upload jalan!</p>
+        </div>
+      </section>
+
       <UploadSection />
       <ToolsSection />
       <ResultSection />

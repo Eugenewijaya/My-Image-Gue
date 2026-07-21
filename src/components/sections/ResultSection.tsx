@@ -47,10 +47,10 @@ export const ResultSection = () => {
           className="text-center mb-16"
         >
           <h2 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[var(--color-primary-cyan)] to-[var(--color-primary-blue)] mb-6 tracking-tight">
-            Behold The Magic
+            Voila! Ini Hasilnya
           </h2>
           <p className="text-xl md:text-2xl text-[var(--color-text-muted)] font-medium max-w-2xl mx-auto">
-            Your image, transformed securely right in your browser.
+            Foto kamu udah kelar diproses, aman langsung dari browser.
           </p>
         </motion.div>
         
@@ -110,7 +110,7 @@ export const ResultSection = () => {
             className="px-8 py-4 bg-[var(--color-primary-cyan)] text-[var(--color-background)] font-bold rounded-full text-lg flex items-center gap-3"
           >
             <Download size={24} />
-            Download {resultType === 'svg' ? 'SVG' : 'Image'}
+            Download {resultType === 'svg' ? 'SVG' : 'Foto'}
           </motion.button>
           
           <motion.button
@@ -120,7 +120,7 @@ export const ResultSection = () => {
             className="px-8 py-4 bg-white/10 text-white font-bold rounded-full text-lg flex items-center gap-3 border border-white/20 hover:bg-white/20 transition-colors"
           >
             <RotateCcw size={24} />
-            Start Over
+            Mulai Lagi
           </motion.button>
         </motion.div>
       </div>

@@ -65,7 +65,7 @@ export const SmartDropZone = () => {
             className="px-6 py-3 bg-[var(--color-accent-rose)] text-white font-semibold rounded-full shadow-lg flex items-center gap-2"
           >
             <ImageIcon size={20} />
-            Replace Image
+            Ganti Foto
           </motion.button>
         </div>
       </motion.div>
@@ -102,10 +102,10 @@ export const SmartDropZone = () => {
         
         <div>
           <p className="text-xl font-semibold text-slate-700">
-            {isDragActive ? "Drop the image here..." : "Drag & drop your image"}
+            {isDragActive ? "Lepas fotomu di sini..." : "Seret & lepas fotomu di sini"}
           </p>
           <p className="text-sm text-slate-500 mt-2">
-            Supports JPG, PNG, WebP, BMP up to 20MB
+            Bisa format JPG, PNG, WebP, BMP (Maks. 20MB)
           </p>
         </div>
 
@@ -114,7 +114,7 @@ export const SmartDropZone = () => {
           whileTap={{ scale: 0.95 }}
           className="mt-4 px-6 py-2 bg-[var(--color-primary-blue)] text-white rounded-full font-medium shadow-md shadow-blue-500/30"
         >
-          Browse Files
+          Cari File
         </motion.button>
       </div>
       </motion.div>

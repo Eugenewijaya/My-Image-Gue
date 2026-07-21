@@ -17,11 +17,12 @@ export const UploadSection = () => {
           transition={{ duration: 0.8, type: "spring", bounce: 0.4 }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-slate-800 tracking-tight mb-4">
-            Start Your Journey
+          <h2 className="text-4xl md:text-5xl font-black text-slate-800 tracking-tight mb-4">
+            Upload Fotomu Di Sini!
           </h2>
-          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-            Drop an image below to enhance, vectorize, or remove its background instantly right in your browser.
+          <p className="text-slate-600 text-lg max-w-2xl mx-auto">
+            Tinggal seret dan lepas foto yang mau kamu edit, sisanya biar kita yang urus. 
+            Santai, foto kamu diproses langsung di komputermu, nggak bakal bocor kemana-mana.
           </p>
         </motion.div>
 

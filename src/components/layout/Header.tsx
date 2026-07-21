@@ -4,7 +4,30 @@ import React from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 
+import { useAppStore } from "@/stores/appStore";
+
 export const Header = () => {
+  const setUploadedFile = useAppStore((state) => state.setUploadedFile);
+  const fileInputRef = React.useRef<HTMLInputElement>(null);
+
+  const handleUploadClick = () => {
+    fileInputRef.current?.click();
+  };
+
+  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const files = e.target.files;
+    if (files && files.length > 0) {
+      setUploadedFile(files[0]);
+      setTimeout(() => {
+        document.getElementById('tools-section')?.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
+    }
+    // Reset input value so the same file can be selected again if needed
+    if (fileInputRef.current) {
+      fileInputRef.current.value = '';
+    }
+  };
+
   return (
     <header className="fixed top-0 left-0 right-0 z-50 px-6 py-4 backdrop-blur-md bg-white/70 border-b border-slate-200/50">
       <div className="max-w-6xl mx-auto flex items-center justify-between">
@@ -25,9 +48,9 @@ export const Header = () => {
           animate={{ opacity: 1, y: 0 }}
           className="hidden md:flex items-center gap-8"
         >
-          <a href="#hero-section" className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Home</a>
-          <a href="#upload-section" className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Workspace</a>
-          <a href="#tools-section" className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Tools</a>
+          <a href="#hero-section" className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Beranda</a>
+          <a href="#fitur-section" className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Fitur Kece</a>
+          <a href="#upload-section" className="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Cobain Yuk</a>
         </motion.nav>
 
         <motion.div 
@@ -35,14 +58,21 @@ export const Header = () => {
           animate={{ opacity: 1, x: 0 }}
           className="flex items-center gap-4"
         >
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-slate-500 hover:text-slate-800 transition-colors">
+          <a href="https://github.com/Eugenewijaya/My-Image-Gue" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-slate-500 hover:text-slate-800 transition-colors">
             GitHub
           </a>
+          <input 
+            type="file" 
+            ref={fileInputRef} 
+            onChange={handleFileChange} 
+            className="hidden" 
+            accept="image/jpeg,image/png,image/webp,image/bmp,image/tiff" 
+          />
           <button 
-            onClick={() => document.getElementById('upload-section')?.scrollIntoView({ behavior: 'smooth' })}
-            className="px-4 py-2 bg-slate-900 text-white rounded-full text-sm font-medium hover:bg-slate-800 transition-colors shadow-md"
+            onClick={handleUploadClick}
+            className="px-5 py-2.5 bg-gradient-to-r from-blue-600 to-cyan-500 text-white rounded-full text-sm font-bold hover:shadow-lg hover:shadow-blue-500/30 transition-all transform hover:-translate-y-0.5 active:translate-y-0"
           >
-            Start Magic
+            Upload Foto
           </button>
         </motion.div>
       </div>

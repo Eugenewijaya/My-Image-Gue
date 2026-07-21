@@ -28,24 +28,24 @@ export const ToolsSection = () => {
   const tools = [
     {
       id: "upscale" as ToolType,
-      title: "AI Enhance & Upscale",
-      description: "Boost resolution and recover details using Super-Resolution AI.",
+      title: "AI Bikin HD",
+      description: "Bikin foto pecah jadi tajem lagi pakai Super-Resolution AI.",
       icon: <Maximize2 size={32} />,
       color: "from-blue-500 to-cyan-400",
       initial: { x: -100, opacity: 0, rotate: -10 },
     },
     {
       id: "removeBg" as ToolType,
-      title: "Background Magic",
-      description: "Instantly isolate subjects with pixel-perfect precision.",
+      title: "Hapus Background",
+      description: "Otomatis ngehapus background foto kamu dengan presisi tinggi.",
       icon: <Scissors size={32} />,
       color: "from-fuchsia-500 to-rose-400",
       initial: { y: 100, opacity: 0, rotate: 0 },
     },
     {
       id: "vectorize" as ToolType,
-      title: "Vectorize SVG",
-      description: "Convert raster images to infinitely scalable vector paths.",
+      title: "Ubah ke Vektor",
+      description: "Convert foto biasa jadi format vektor SVG yang nggak pecah di-zoom.",
       icon: <PenTool size={32} />,
       color: "from-amber-500 to-orange-400",
       initial: { x: 100, opacity: 0, rotate: 10 },
@@ -64,7 +64,7 @@ export const ToolsSection = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-slate-800 tracking-tight">
-            Choose Your Tool
+            Pilih Alatnya
           </h2>
         </motion.div>
 
@@ -175,7 +175,7 @@ export const ToolsSection = () => {
                 }}
                 className="px-8 py-4 bg-[var(--color-primary-blue)] text-white font-bold rounded-full shadow-lg shadow-blue-500/40 text-lg w-full"
               >
-                Start Magic Process
+                Mulai Proses Ajaib
               </motion.button>
             ) : (
               <div className="w-full bg-white p-6 rounded-2xl shadow-xl ring-1 ring-slate-200">

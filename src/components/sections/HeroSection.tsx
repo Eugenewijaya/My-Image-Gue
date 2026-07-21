@@ -22,7 +22,7 @@ export const HeroSection = () => {
           className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full border border-blue-500/20 bg-blue-50/50 backdrop-blur-sm text-blue-700 font-medium text-sm shadow-sm"
         >
           <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-          100% Client-Side Processing. Absolute Privacy.
+          Aman 100%, semua diproses langsung di devicemu. Nggak ada data yang nyangkut di server.
         </motion.div>
         
         <motion.h1
@@ -40,7 +40,7 @@ export const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="mt-6 text-lg md:text-xl text-slate-600 max-w-2xl mx-auto leading-relaxed font-medium"
         >
-          The cinematic digital experience for AI image processing. Enhance, vectorize, and remove backgrounds directly in your browser with zero server uploads.
+          Bikin foto kamu makin kece badai! Mau jernihin foto buram, hapus background ribet, atau ubah jadi vektor rapi? Semuanya tinggal sat-set langsung dari browser kamu.
         </motion.p>
       </motion.div>
     </section>
