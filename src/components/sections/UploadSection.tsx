@@ -6,8 +6,7 @@ import { SmartDropZone } from "@/components/ui/SmartDropZone";
 import { useAppStore } from "@/stores/appStore";
 
 export const UploadSection = () => {
-  const uploadedUrl = useAppStore((state) => state.uploadedUrl);
-
+  // uploadedUrl is not directly needed for rendering in this section unless we display it here
   return (
     <section className="relative min-h-screen flex items-center justify-center py-20 px-4">
       <div className="max-w-5xl w-full mx-auto relative z-10">

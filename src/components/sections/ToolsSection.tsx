@@ -1,13 +1,12 @@
 "use client";
 
-import React, { useEffect, useRef } from "react";
+import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Maximize2, Scissors, PenTool } from "lucide-react";
 import { useAppStore, ToolType } from "@/stores/appStore";
 import { resizeImage } from "@/lib/utils/image";
 
 export const ToolsSection = () => {
-  const sectionRef = useRef<HTMLSelectElement>(null);
   const uploadedUrl = useAppStore((state) => state.uploadedUrl);
   const activeTool = useAppStore((state) => state.activeTool);
   const setActiveTool = useAppStore((state) => state.setActiveTool);
@@ -57,7 +56,7 @@ export const ToolsSection = () => {
 
   return (
     <section id="tools-section" className="relative min-h-screen flex items-center justify-center py-20 px-4">
-      <div className="max-w-6xl w-full mx-auto relative z-10">
+      <div className="container mx-auto px-6 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}

@@ -77,12 +77,12 @@ export const ResultSection = () => {
           
           {/* Before (Original) Image - clipped */}
           <div 
-            className="absolute inset-0 h-full overflow-hidden"
-            style={{ width: `${sliderPosition}%` }}
+            className="absolute inset-0 w-full h-full"
+            style={{ clipPath: `polygon(0 0, ${sliderPosition}% 0, ${sliderPosition}% 100%, 0 100%)` }}
           >
              <div 
-                className="w-full h-full bg-contain bg-center bg-no-repeat absolute left-0 top-0" 
-                style={{ backgroundImage: `url(${uploadedUrl})`, width: containerRef.current?.offsetWidth || '100vw' }} 
+                className="w-full h-full bg-contain bg-center bg-no-repeat" 
+                style={{ backgroundImage: `url(${uploadedUrl})` }} 
               />
           </div>
           
