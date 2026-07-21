@@ -1,60 +1,46 @@
 <div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHJzNDBxc2E4MXpudDFpY3NxMTJrcXZmMGVxdDFiaHRjNWl2MTIxdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oKIPnAiaMCws8nOsE/giphy.gif" width="150" alt="Magic Animation" />
   
-  # ✨ My Image Gue ✨
-
-  <a href="https://github.com/Eugenewijaya/My-Image-Gue">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=100%25+Client-Side+AI;Absolute+Privacy;Zero+Server+Uploads" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <strong>The cinematic digital experience for AI image processing directly in your browser.</strong>
-  </p>
+  # ? My Image Gue ?
+  
+  **Platform Edit Foto Super Cepat, Praktis & 100% Aman!**
   
   <p align="center">
-    <img src="https://img.shields.io/badge/Privacy-100%25%20Client--Side-success?style=for-the-badge&logo=shield" alt="Privacy First" />
-    <img src="https://img.shields.io/badge/AI-Transformers.js-blue?style=for-the-badge&logo=openai" alt="Transformers.js" />
-    <img src="https://img.shields.io/badge/UI-Framer%20Motion-fuchsia?style=for-the-badge&logo=framer" alt="Framer Motion" />
+    <img src="https://img.shields.io/badge/Status-Live_Production-success?style=for-the-badge&logo=vercel" alt="Status" />
+    <img src="https://img.shields.io/badge/Powered_by-AI-blue?style=for-the-badge" alt="AI" />
+    <img src="https://img.shields.io/badge/Privacy-100%25_Secure-green?style=for-the-badge&logo=shield" alt="Privacy" />
   </p>
 </div>
 
 ---
 
-## 🚀 Welcome to the Future of Image Processing
+## ?? Kenapa Harus "My Image Gue"?
+Pernah ribet harus install aplikasi berat cuma buat hapus background atau gedein resolusi foto? Tenang, **My Image Gue** hadir buat nyelesaiin masalah foto kamu dalam hitungan detik! Semua diproses langsung di browser kamu, jadi privasi sangat terjamin�foto nggak di-upload ke server mana pun.
 
-**My Image Gue** is a cutting-edge web application that brings heavy AI image processing models directly to your browser. No more waiting for server uploads, no more worrying about your private photos being saved somewhere on the internet. Everything runs locally on your device!
+### ?? Fitur Utama
+1. **?? Hapus Background Ajaib (Remove BG)**  
+   *Foto produk atau selfie kamu jadi transparan seketika! Cocok banget buat bikin stiker, presentasi, atau konten sosmed.*
+   
+2. **?? Bikin Resolusi HD (Upscaler)**  
+   *Punya foto jadul atau blur? Bikin jadi tajam dan high-res tanpa ribet. AI kita siap memperbaikinya.*
+   
+3. **?? Ubah Jadi Vektor (Vectorizer)**  
+   *Ubah foto atau logomu jadi format SVG (Vektor) yang anti-pecah biar bisa di-scale segede baliho sekalipun!*
 
-### 🌟 Key Features
+## ?? Cara Pakainya Gampang Banget!
+1. Buka websitenya (Link bakal tersedia di profil developer).
+2. **Upload** foto andalan kamu.
+3. **Pilih Tools** yang kamu butuhin (Remove BG / Upscale / Vectorize).
+4. Tunggu beberapa detik (sambil minum kopi ?).
+5. **Download** hasilnya. Selesai!
 
-🪄 **Background Magic (Remove Background)**  
-Instantly and accurately isolate subjects from any background with pixel-perfect precision using the powerful MODNet AI model. 
-
-🔍 **AI Enhance & Upscale**  
-Boost resolution and recover lost details using Super-Resolution AI (SwinIR). Turn blurry pictures into crisp, high-definition memories.
-
-🎨 **Vectorize to SVG**  
-Convert raster images (PNG/JPG) to infinitely scalable vector paths (SVG) that can be resized without losing quality. Perfect for logos and graphics!
-
----
-
-## 🛡️ Absolute Privacy Guarantee
-
-Unlike most AI tools on the market, **My Image Gue** does NOT upload your images to any server.
-
-- **Zero Data Collection**: We don't store, view, or process your images on our servers.
-- **Client-Side Inferencing**: Thanks to WebAssembly and WebGL, the AI runs right inside your browser!
-- **No History**: Once you refresh the page, your workspace is wiped clean forever.
-
----
-
-## 💡 How It Works
-
-1. **Upload or Drag & Drop** your image into the cinematic workspace.
-2. **Choose your Magic Tool** (Remove Background, Upscale, or Vectorize).
-3. **Wait for the AI** to download its brain (only on the first run) and process your image locally.
-4. **Download** your magical result!
+> *"Nggak perlu jadi desainer pro buat dapet hasil edit foto premium. Semuanya serba otomatis dan secepat kilat!"*
 
 ---
 
 <div align="center">
-  <p>Built with ❤️ for absolute privacy and beautiful user experience.</p>
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjM2NXE5MTQ1ZXJtazR3dThlaDRwYzZpMmY0Z29kMWN3cWExNnlxaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tP21xUQnOCIIoFi/giphy.gif" width="100%" alt="Footer Animation" />
+  
+  <br />
+  <p>Dibuat dengan ?? oleh Eugenewijaya</p>
 </div>
